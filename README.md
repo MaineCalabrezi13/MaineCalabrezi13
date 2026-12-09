@@ -47,12 +47,6 @@
 
 ---
 
-### 📂 O que você encontra por aqui?
-* 🧠 **Inteligência Artificial & Dados:** Modelos preditivos, visão computacional (como tradução de Libras e diagnóstico de plantas) e análise exploratória.
-* 🔌 **Hardware & Embarcados:** Projetos práticos com Arduino, sensores, displays e lógica de circuitos.
-* 🌐 **Desenvolvimento & Inovação:** Aplicações web, protótipos de software e soluções criadas durante programas de pré-incubação e disciplinas da faculdade.
-
----
 
 ### 📊 Estatísticas do GitHub
 
@@ -60,10 +54,6 @@
   <img height="165em" src="https://streak-stats.demolab.com?user=MaineCalabrezi13&theme=dark&hide_border=true&background=0d1117&ring=FF1493&fire=FF1493&currStreakLabel=FF1493&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
   <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaineCalabrezi13&theme=github_dark" alt="Linguagens mais usadas" />
 </div>
-
----
-
-### 📫 Onde me encontrar
 
 <div align="center">
   <a href="https://www.linkedin.com/in/maine-calabrezi-17b611278/" target="_blank">
