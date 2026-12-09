@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  Sou estudante de <b>Engenharia de Computação</b>  
+  Sou estudante de <b>Engenharia de Computação.</b>  
   Aqui você vai encontrar desde <b>projetos acadêmicos</b> até <b>projetos pessoais</b>.
 </p>
 
