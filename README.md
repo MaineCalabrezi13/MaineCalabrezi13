@@ -3,19 +3,9 @@
 </div>
 
 <p align="center">
-  Estudante de <b>Engenharia de Computação</b> apaixonada por transformar ideias em código, dados e hardware. 
-  Aqui você vai encontrar desde <b>projetos acadêmicos</b> (Machine Learning, Redes, Eletrônica e Microcontroladores) até <b>iniciativas pessoais e de inovação</b>.
+  Sou estudante de <b>Engenharia de Computação</b>  
+  Aqui você vai encontrar desde <b>projetos acadêmicos</b> até <b>projetos pessoais</b>.
 </p>
-
-<br>
-
-### 👩‍💻 Sobre mim
-- 🎓 Graduanda em **Engenharia de Computação** na **UniSATC**
-- 🤖 Explorando o universo de **Ciência de Dados, Machine Learning & Deep Learning**
-- ⚡ entusiasta de **Sistemas Embarcados, Arduino e Redes de Computadores**
-- 🚀 Experiência com desenvolvimento de soluções inovadoras e prototipagem
-
----
 
 ### 🛠️ Tecnologias & Ferramentas
 
