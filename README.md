@@ -56,9 +56,9 @@
 
 ### 📊 Estatísticas do GitHub
 
-<div align="center">  
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MaineCalabrezi13&show_icons=true&count_private=true&hide_border=true&title_color=FF1493&icon_color=FF1493&text_color=c9d1d9&bg_color=0d1117"/> 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaineCalabrezi13&layout=compact&hide_border=true&title_color=FF1493&text_color=c9d1d9&bg_color=0d1117"/>
+<div align="center">
+  <img height="165em" src="https://streak-stats.demolab.com?user=MaineCalabrezi13&theme=dark&hide_border=true&background=0d1117&ring=FF1493&fire=FF1493&currStreakLabel=FF1493&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaineCalabrezi13&theme=github_dark" alt="Linguagens mais usadas" />
 </div>
 
 ---
