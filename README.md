@@ -47,9 +47,6 @@
 
 ---
 
-
-### 📊 Estatísticas do GitHub
-
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=MaineCalabrezi13&theme=dark&hide_border=true&background=0d1117&ring=FF1493&fire=FF1493&currStreakLabel=FF1493&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
   <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaineCalabrezi13&theme=github_dark" alt="Linguagens mais usadas" />
