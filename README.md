@@ -56,10 +56,8 @@
   <a href="https://www.linkedin.com/in/maine-calabrezi-17b611278/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="mailto:eng.computacao@satc.edu.br">
+  <a href="mailto:calabrezimaine1303@gmail.com">
     <img src="https://img.shields.io/badge/-Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://www.kaggle.com/" target="_blank">
-    <img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white">
-  </a>
+
 </div>
