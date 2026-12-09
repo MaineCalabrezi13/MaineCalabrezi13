@@ -7,7 +7,6 @@
   Aqui você vai encontrar desde <b>projetos acadêmicos</b> até <b>projetos pessoais</b>.
 </p>
 
-### 🛠️ Tecnologias & Ferramentas
 
 <table align="center">
   <tr>
